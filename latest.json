@@ -1,10 +1,10 @@
 {
-  "versionName": "6.28.1",
-  "versionCode": 157,
-  "changelog": "\n## Distinzione visiva tra interfaccia Normale e Belka e pulizia delle card\n\n- **Identità visiva distinta tra interfaccia Normale e Belka**: Il tema classico adotta superfici tonali morbide prive di bordi con angoli più ampi e pulsanti arrotondati a pillola, mentre il layout Belka mantiene le tessere Bento geometriche incorniciate da contorni sottili.\n- **Rimozione delle barrette verticali colorate dalle schede Belka**: Eliminate le bande verticali laterali sulle card dei mazzi salvati, sulle intestazioni delle sezioni nel visualizzatore mazzo e nella sezione Aspetto per uno stile più pulito, simmetrico e uniforme.",
-  "apkUrl": "https://github.com/madesho/ydke-forge-updates/releases/download/v6.28.1/ydke-forge-6.28.1.apk",
-  "apkSha256": "751811E66D65CD6E68B90153F8F949DAB0E0E8B14BDA3B6AEB3FA3D8A2E229F4",
+  "versionName": "6.28.2",
+  "versionCode": 158,
+  "changelog": "\n## Accessibilità a caratteri ingranditi, caricamento ricerca e pulizia visiva\n\n- **Leggibilità completa anche con caratteri di sistema ingranditi (fino al 200%)**: Le schede dei risultati di ricerca si adattano ora dinamicamente in altezza senza tagliare le descrizioni, i badge e le statistiche ATK/DEF vanno a capo in modo ordinato, i pulsanti d'azione nel convertitore e nei mazzi salvati si dispongono su righe leggibili senza troncamenti e la scheda principale di navigazione usa l'etichetta compatta \"Converti\".\n- **Stati di ricerca e notifiche più chiari e precisi**: La schermata di ricerca mostra ora lo stato di caricamento durante l'inizializzazione del catalogo anziché un falso messaggio di assenza risultati, distingue il database locale vuoto con accesso diretto al download e posiziona le notifiche nella parte superiore dello schermo per non coprire mai il pulsante \"Converti Mazzo\" o la barra di navigazione.\n- **Segnalazione accessibile della legalità del mazzo e coerenza dei pulsanti**: Le capsule di conteggio Main/Extra/Side affiancano un'icona di avviso e descrizioni complete per TalkBack quando un mazzo è incompleto o supera il limite di carte; il campo di testo del convertitore include un'etichetta dedicata per screen reader, mentre i pulsanti di conversione, salvataggio e importazione si disabilitano automaticamente a campo vuoto.\n- **Contrasto migliorato in modalità Chiara e raffinatezza dell'interfaccia**: Rafforzato il contrasto dei badge \"Normale\" e \"LUCE\" su sfondo chiaro, rimosso il rumore visivo superfluo nelle intestazioni del convertitore e nelle sezioni dei mazzi, ottimizzato l'elenco dei mazzi salvati nella finestra di selezione rapida e resa più pulita la pagina Impostazioni.",
+  "apkUrl": "https://github.com/madesho/ydke-forge-updates/releases/download/v6.28.2/ydke-forge-6.28.2.apk",
+  "apkSha256": "2E193D630B27A86604DD3950DAB3763B00EDC1395BCBB159ECEFCC2A133FE0D8",
   "apkSize": 4021547,
-  "releasePageUrl": "https://github.com/madesho/YDKE-Forge/releases/tag/v6.28.1",
-  "minVersionCode": 157
+  "releasePageUrl": "https://github.com/madesho/YDKE-Forge/releases/tag/v6.28.2",
+  "minVersionCode": 158
 }
